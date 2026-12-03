@@ -1,5 +1,4 @@
 # Ultralytics YOLO 🚀, AGPL-3.0 license
-# YOLOv8-NIR object detection model with NIR anything module
 
 # Parameters
 nc: 80 # number of classes
